@@ -1,0 +1,15 @@
+{
+  "templateId": "3f1oasd2km",
+  "name": "bao-blender-53-previs",
+  "image": "nvidia/cuda:12.4.1-runtime-ubuntu22.04",
+  "category": "NVIDIA",
+  "disk": 20,
+  "ports": ["22/tcp"],
+  "startSsh": true,
+  "startJupyter": false,
+  "public": false,
+  "serverless": false,
+  "runnerScript": "D:\\KODEX\\Tools\\bin\\runpod_blender_render.py",
+  "workflowDoc": "D:\\KODEX\\Tools\\runpod_blender_53_template\\README_RUNPOD_WORKFLOW.md",
+  "verifiedAt": "2026-12-11"
+}
